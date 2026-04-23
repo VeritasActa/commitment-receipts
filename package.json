@@ -1,0 +1,18 @@
+{
+  "name": "commitment-receipts-poc",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Commitment-based selective-disclosure receipts for draft-farley-acta-signed-receipts. Demonstrates SHA-256 field commitments, algorithm-agile signing, chain integrity, selective disclosure, and libzk composition surface.",
+  "scripts": {
+    "demo": "npx tsx src/demo.ts"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.4.0",
+    "@noble/hashes": "^1.4.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.0",
+    "typescript": "^5.6.0"
+  }
+}
